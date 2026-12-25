@@ -8,7 +8,7 @@ Please visit my pronouns.page to see my triggers and discomforts before you int,
 
 hi if I do something wrong I'll scramble to fix it faster than I did try to fix my addiction to cutting myself hi im getting angsty again fuck being an emo teenager guhhhhh grrrr >:(((( im so mad grrr >:((((
 
-hi. im micah.
+hi. im andy.
 
 i use he/him prns.
 
