@@ -1,3 +1,6 @@
+<img width="112" height="112" alt="1000001024" src="https://github.com/user-attachments/assets/a3b4a76c-d3b1-410e-bb21-fc968ca354f9" />
+
+
 i love science i love science im gonna drink sulfuric acid minecraft drinking sound dies
 
 #ABSOLUTELYGOINGTOHELLWHENIDIE
