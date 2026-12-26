@@ -7,7 +7,7 @@ spokeishere's #2 fan 🥹
 
 i love science i love science im gonna drink sulfuric acid minecraft drinking sound dies
 
-hi. im andy.
+hi. im giggle.
 
 i use he/him prns.
 
